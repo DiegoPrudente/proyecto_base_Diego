@@ -4,6 +4,7 @@ def main():
     op = Operaciones()
     op.leerNumeros()
     op.potencia()
+    op.raiz()
     op.mostrarResultado()
     
 if __name__ == "__main__":
